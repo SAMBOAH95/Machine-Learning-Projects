@@ -99,6 +99,16 @@ The test dataset contains 76 images and 120 instances. The distribution of insta
 
 The test set was also examined across multiple experiments, so it should be considered an exploratory holdout rather than a completely untouched final evaluation.
 
+## Visualizations
+
+### Model Performance Comparison
+
+![Model Performance Comparison](visualizations/model_performance_comparison.png)
+
+### Inference Time Comparison
+
+![Inference Time Comparison](visualizations/inference_time_comparison.png)
+
 ## Conclusion
 
 The project demonstrates the application of YOLOv8n to traffic sign detection. Experimental results show that increasing input resolution improved detection performance, although it also increased inference time.
